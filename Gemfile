@@ -64,3 +64,12 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "cssbundling-rails", "~> 1.4"
+gem 'simple_form'
+gem "devise", "~> 5.0"
+
+gem "dartsass-rails", "~> 0.5.1"
+gem 'bootstrap', "~> 5.3.0"
+gem 'faker'
+gem 'pagy', '~> 9.3'
