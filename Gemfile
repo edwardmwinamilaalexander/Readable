@@ -72,4 +72,4 @@ gem "devise", "~> 5.0"
 gem "dartsass-rails", "~> 0.5.1"
 gem 'bootstrap', "~> 5.3.0"
 gem 'faker'
-gem 'pagy', '~> 9.3'
+gem 'pagy', '~> 43.3'
